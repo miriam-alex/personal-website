@@ -165,7 +165,7 @@ export default function App() {
           <div className="hero-grid">
             <div className="hero-copy">
               <p>
-                In the spirit of always being crafty, here are some of things I've made.
+                Here are some things I've made!
               </p>
             </div>
             <div className="hero-note">
